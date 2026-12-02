@@ -1,0 +1,1 @@
+/* náhled: měření vypnuto */
